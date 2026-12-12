@@ -15,7 +15,7 @@ Needs Node 20+. No Docker or separate server to run.
 
 ## What the plugin runs and sends
 
-- It starts one local MCP server, `npx -y norc-mcp@0.3.0` (the open-source [norc-mcp](https://github.com/norcapp/norc-mcp) package, pinned to an exact version), over stdio.
+- It starts one local MCP server, `npx -y norc-mcp@0.4.4` (the open-source [norc-mcp](https://github.com/norcapp/norc-mcp) package, pinned to an exact version), over stdio.
 - The server sends your norc API key and each tool request (list, create, update or delete jobs and machines, read run history) to `https://vault.norc.app`, norc's own API, and nowhere else. It stores nothing and has no database of its own.
 - The plugin has no hooks, no scripts and no background processes.
 - Privacy policy: https://norc.app/privacy. Terms: https://norc.app/terms. Support: https://norc.app/support.
